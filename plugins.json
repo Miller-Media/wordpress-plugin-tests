@@ -3,7 +3,7 @@
     "php_runtime": "8.2",
     "php_latest": "8.6",
     "wp_ci_floor": "6.4",
-    "wc_latest_tested": "11.2",
+    "wc_latest_tested": "11.3",
     "wp_latest_tested": "7.2"
   },
   "plugins": [
@@ -102,7 +102,7 @@
       "main_file": "wpmandrill.php",
       "version_constant": "SEWM_VERSION",
       "text_domains": ["send-emails-with-mandrill"],
-      "requires_php": "8.1",
+      "requires_php": "8.2",
       "requires_wp": "5.9",
       "wc": null,
       "wc_optional_leg": "latest",
